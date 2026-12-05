@@ -1,2 +1,16 @@
-# employee-management-system
-Employee Management System developed using C programming. This project allows users to add, view, search, update, and delete employee records through a simple menu-driven interface.
+
+## Features
+- Add Employee
+- View Employee Details
+- Search Employee
+- Exit the System
+
+## Technologies Used
+- C Programming
+- Structures
+- Functions
+- Arrays
+- Loops and Switch Case
+
+## Project Type
+Mini Project
